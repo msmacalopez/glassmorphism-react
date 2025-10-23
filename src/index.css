@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  background: black;
+  color: white;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  position: relative;
+  width: 100%;
+}
+.roboto-mono {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.c1,
+.c2,
+.c3,
+.c4 {
+  width: 150px;
+  height: 150px;
+  position: absolute;
+  background: yellow;
+}
+.c1 {
+  background: linear-gradient(orangered, yellow);
+  top: 100px;
+  left: 100px;
+  border-radius: 90% 20%;
+}
+.c2 {
+  background: linear-gradient(green, yellow);
+  top: 250px;
+  right: 150px;
+  border-radius: 40% 80% 20% 80%;
+}
+.c3 {
+  background: linear-gradient(fuchsia, yellow);
+  bottom: 100px;
+  left: 200px;
+  border-radius: 90% 30% 60% 10%;
+}
+.blur-layer {
+  width: 100vw;
+  height: 100vh;
+  /* background-color: red; */
+  backdrop-filter: blur(3px);
+  position: absolute;
+  inset: 0;
+}
+.credit-card {
+  position: absolute;
+  /* top: 50%;
+  left: 50%; */
+
+  width: 380px;
+  height: 220px;
+  background: rgba(170, 169, 169, 0.336);
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.664);
+  box-shadow: 0 4px 30px rgba(102, 101, 101, 0.705);
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+.num {
+  font-size: 1.8rem;
+  padding-top: 60px;
+}
+.details {
+  padding-top: 30px;
+  text-transform: uppercase;
+
+  display: flex;
+  justify-content: space-between;
+  /* gap: 2px; */
+}
+.top {
+  font-size: 0.7rem;
+}
+.bottom {
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+}
+.details > div:last-child {
+  font-size: 2rem;
+  font-weight: bolder;
+}
+.c4 {
+  background: linear-gradient(blue, purple);
+  /* position: absolute; */
+  border-radius: 40% 50%;
+  top: calc(300px);
+  left: calc(50%-200px);
+}
